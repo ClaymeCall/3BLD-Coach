@@ -143,3 +143,6 @@ Nothing is required for the current feature set. Possible refinements to
    terminology) rather than just labeling `(twist)`/`(flip)`/`(parity)`.
 3. Visual representation of the cube (CLI or TUI).
 4. JSON import/export of memo sessions.
+## AI Usage Disclosure
+
+The initial attempts in C and the code architecture choices were done without AI; the Rust implementation was done with AI, working synchronously.
